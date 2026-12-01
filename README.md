@@ -51,6 +51,10 @@ that solve real-world problems.
     <img src="https://avatars.githubusercontent.com/Project-Originalis" width="50" height="50" style="border-radius:50%" alt="Project-Originalis"/>
   </a>
   &nbsp;
+  <a href="https://github.com/IBM">
+<img src="https://avatars.githubusercontent.com/u/1459110?v=4" width="50" height="50" style="border-radius:50%" alt="IBM"/>
+  </a>
+  &nbsp;
   <a href="https://github.com/Leechyapporg">
     <img src="https://avatars.githubusercontent.com/Leechyapporg" width="50" height="50" style="border-radius:50%" alt="Leechyapporg"/>
   </a>
@@ -59,13 +63,11 @@ that solve real-world problems.
     <img src="https://static.vecteezy.com/system/resources/previews/033/293/988/non_2x/navigation-icon-illustration-blue-color-illustration-design-free-vector.jpg" width="50" height="50" style="border-radius:50%" alt="MyRecommendation"/>
   </a>
   &nbsp;
-  <a href="https://github.com/IBM">
-    <img src="https://github.com/IBM.png" width="50" height="50" style="border-radius:50%" alt="IBM"/>
+  <a href="https://github.com/Viet-Spark/Platform">
+    <img src="https://avatars.githubusercontent.com/Viet-Spark" width="50" height="50" style="border-radius:50%" alt="Viet-Spark"/>
   </a>
   &nbsp;
 </p>
-
----
 
 ## 🌱 Open Source Contributions
 
