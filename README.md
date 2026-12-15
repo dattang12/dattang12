@@ -1,15 +1,22 @@
 # Hi there, I'm Dat 👋
 
-CS student at **San Jose State University** building full-stack intelligent AI systems.
-Currently seeking internships in **Software Engineering** or **AI Engineering**.
+Computer Science student at **San Jose State University** with previous engineering experience at multiple companies.
+
+I enjoy building AI systems from scratch, solving challenging engineering problems, and turning ideas into production-ready software.
 
 ---
 
 ## 🤖 What I'm working on
 
-Building **AI Agent & Multi-Agent systems** — designing autonomous
-workflows, tool-use pipelines, and orchestrated agent frameworks
-that solve real-world problems.
+I'm currently interested in **AI agents, agentic infrastructure, and LLM evaluation**, particularly how to make autonomous systems more reliable in real-world applications.
+
+My interests include:
+
+- AI Agents & Multi-Agent Systems
+- LLM Evaluation & Benchmarking
+- AI Infrastructure & Developer Tooling
+- Backend & Distributed Systems
+- Applied Machine Learning
 
 ---
 
